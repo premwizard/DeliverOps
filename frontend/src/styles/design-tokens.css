@@ -1,0 +1,24 @@
+:root {
+  --color-primary: #2563EB;
+  --color-success: #10B981;
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+  --glass-light: rgba(255,255,255,0.6);
+  --glass-dark: rgba(10,12,20,0.5);
+  --radius-card: 12px;
+  --radius-panel: 16px;
+}
+
+.glass {
+  background: linear-gradient(135deg, rgba(255,255,255,0.6), rgba(255,255,255,0.36));
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --glass: var(--glass-dark); }
+  .glass {
+    background: linear-gradient(135deg, rgba(8,10,12,0.6), rgba(16,18,24,0.36));
+    border: 1px solid rgba(255,255,255,0.04);
+  }
+}
